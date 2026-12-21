@@ -280,6 +280,7 @@ ul li { margin: 4px 0; }
   line-height: 1;
 }
 .ico.warm { background: var(--warm-soft); }
+.ico img { width: 32px; height: 32px; display: block; object-fit: contain; }
 
 /* ---------- 步骤 / 时间线 ---------- */
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
