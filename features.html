@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="心语功能体验：情绪日记、AI 共情回复、趋势与回顾、时光轴、写给未来。">
+  <title>功能体验 · 心语</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap topbar">
+    <a class="logo" href="index.html">心语<small>Xinyu</small></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="features.html" class="active">功能体验</a>
+      <a href="treehole.html">匿名树洞</a>
+      <a href="self-check.html">情绪自评</a>
+      <a href="about.html">关于我们</a>
+    </nav>
+    <a class="nav-cta" href="#diary">开始记录</a>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">首页</a> / 功能体验</p>
+      <p class="eyebrow">功能体验</p>
+      <h1>把每天的心情，变成看得见的记录。</h1>
+      <p>从一条情绪日记开始，心语会陪你完成记录、回应、回顾与回望。下面用真实界面与示例数据，带你逐一看一遍。</p>
+    </div>
+  </section>
+
+  <section class="block" id="diary">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <p class="split-tag">01 · 情绪日记</p>
+          <h3>不用写得很长，真实就够了。</h3>
+          <p>选择当下最接近的情绪、天气与场景标签，再写下几句想说的话。系统会记录你此刻的状态，并在之后帮你整理成趋势图、情绪日历和周报。</p>
+          <ul class="check-list">
+            <li>情绪、天气与场景标签，点选即可，不用组织华丽的语言</li>
+            <li>草稿自动保存，断网时也能继续写，联网后自动同步</li>
+            <li>日记默认私密，只有自己可以查看</li>
+            <li>按日期回看每一次记录，慢慢拼出自己的情绪地图</li>
+          </ul>
+        </div>
+        <figure class="media-card phone-shot">
+          <img src="images/app-diary.svg" width="584" height="1264" alt="心语 v3.4.0.3072 日记详情页界面示意：情绪标签开心、8 分、晴天、私密、AI 的共情回复，以及叠在界面上的本版更新说明弹窗">
+          <figcaption>日记详情页与更新说明弹窗界面示意（v3.4.0.3072 重绘）· 演示账号数据</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="ai">
+    <div class="wrap">
+      <div class="split reverse">
+        <div>
+          <p class="split-tag">02 · AI 共情回复</p>
+          <h3>先被听见，再慢慢理清。</h3>
+          <p>写完日记后，AI 会以流式方式给出温和的陪伴文字，并生成情绪评分。它不是冷冰冰的评分机器，更像一个愿意先听你说完的倾听者。</p>
+          <ul class="check-list">
+            <li>流式回复逐字出现，像有人在对面认真回应</li>
+            <li>结合当前日记内容生成情绪评分，帮你看清强度</li>
+            <li>可以「继续聊聊」多轮追问，也可以点「听它说」语音播报</li>
+            <li>未配置模型时，系统会自动降级为离线回复，功能不中断</li>
+          </ul>
+          <p class="note mt-24">AI 回复用于陪伴与情绪梳理，不能替代心理咨询、诊断或治疗。如果持续感到难受，请及时联系专业人员。</p>
+        </div>
+        <div>
+          <div class="chat" aria-label="AI 共情回复示例对话">
+            <div class="bubble user"><span class="who">我 · 日记摘录</span>今天小组作业拖到很晚，感觉自己什么都没做好。</div>
+            <div class="bubble ai"><span class="who">心语 AI · 共情回复</span>听起来你今天真的很累，也对自己有些失望。能把事情坚持做完，本身就已经不容易了。愿意和我说说，最让你难受的是哪一件吗？</div>
+            <div class="bubble user"><span class="who">我 · 继续聊聊</span>大概是觉得只有我在着急吧。</div>
+            <div class="bubble ai"><span class="who">心语 AI · 共情回复</span>那种「只有自己在用力」的感觉确实很孤单。你愿意为这件事着急，说明你很在乎结果，这本身并不是缺点。</div>
+          </div>
+          <p class="chat-caption">示例对话，仅用于展示交互效果</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="trend">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="num">03 — 趋势与回顾</div>
+        <div>
+          <h2>回头看，才看得见自己在往前走。</h2>
+          <p>日、周、月趋势与情绪日历热力图，把零散的记录连成一条线。AI 周报只使用聚合统计，不读取日记原文。</p>
+        </div>
+      </div>
+
+      <div class="split">
+        <div>
+          <p class="split-tag">情绪趋势</p>
+          <h3>那些起伏，都有迹可循。</h3>
+          <p>心语会把每次记录的情绪分汇总成趋势曲线。哪天因为一件小事开心，哪天又莫名低落，看一眼就能回想起来。</p>
+          <ul class="check-list">
+            <li>日、周、月三种时间尺度自由切换</li>
+            <li>情绪日历用颜色深浅呈现每天的状态</li>
+            <li>AI 情绪周报只接收聚合后的数字，不发送日记原文</li>
+            <li>支持导出自己的数据，记录始终属于你</li>
+          </ul>
+        </div>
+        <div class="stack">
+          <figure class="media-card">
+            <img src="images/trend.svg" width="720" height="420" alt="一周情绪趋势示例图：周一到周日情绪分从 5 分逐步回升到 9 分">
+            <figcaption>一周情绪趋势 · 示例数据</figcaption>
+          </figure>
+          <div class="calendar-panel">
+            <h4>情绪日历</h4>
+            <p class="cal-sub">示例月份 · 颜色越深代表当天情绪状态越好</p>
+            <div class="cal-labels">
+              <span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span>
+            </div>
+            <div class="cal-grid">
+              <span class="cal-cell empty"></span>
+              <span class="cal-cell lv3">1</span>
+              <span class="cal-cell lv4">2</span>
+              <span class="cal-cell lv2">3</span>
+              <span class="cal-cell lv3">4</span>
+              <span class="cal-cell lv5">5</span>
+              <span class="cal-cell lv4">6</span>
+              <span class="cal-cell lv2">7</span>
+              <span class="cal-cell lv1">8</span>
+              <span class="cal-cell lv2">9</span>
+              <span class="cal-cell lv3">10</span>
+              <span class="cal-cell lv3">11</span>
+              <span class="cal-cell lv4">12</span>
+              <span class="cal-cell lv3">13</span>
+              <span class="cal-cell lv2">14</span>
+              <span class="cal-cell lv3">15</span>
+              <span class="cal-cell lv4">16</span>
+              <span class="cal-cell lv4">17</span>
+              <span class="cal-cell lv5">18</span>
+              <span class="cal-cell lv4">19</span>
+              <span class="cal-cell lv3">20</span>
+              <span class="cal-cell lv2">21</span>
+              <span class="cal-cell lv3">22</span>
+              <span class="cal-cell lv3">23</span>
+              <span class="cal-cell lv2">24</span>
+              <span class="cal-cell lv4">25</span>
+              <span class="cal-cell lv5">26</span>
+              <span class="cal-cell lv5">27</span>
+              <span class="cal-cell lv4">28</span>
+            </div>
+            <div class="legend">
+              <span>低</span>
+              <span class="legend-dot lv1"></span>
+              <span class="legend-dot lv2"></span>
+              <span class="legend-dot lv3"></span>
+              <span class="legend-dot lv4"></span>
+              <span class="legend-dot lv5"></span>
+              <span>高</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="more">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="num">04 — 更多功能</div>
+        <div>
+          <h2>还有一些，留给特别的时刻。</h2>
+          <p>除了日常记录，心语也为那些重要的节点准备了更长的陪伴方式。</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">🧭</div>
+          <h3>时光轴</h3>
+          <p>把重要的事标在时间轴上，对照大事前后一段时间里的情绪变化，看看自己是如何一步一步走过来的。</p>
+        </article>
+        <article class="card">
+          <div class="ico warm">✉️</div>
+          <h3>写给未来</h3>
+          <p>写一封信给未来的自己，设定解锁日期。在到期之前，这封信会安静地封存，到期才会被打开。</p>
+        </article>
+        <article class="card">
+          <div class="ico">👥</div>
+          <h3>好友与私聊</h3>
+          <p>在树洞里遇到聊得来的人，可以申请加好友。私聊只给两个人看且不进 AI，删除好友后仍可翻看历史消息。</p>
+          <a class="card-link" href="treehole.html#friends">了解好友与私聊</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="num">05 — 功能一览</div>
+        <div>
+          <h2>一张表，看清心语能做什么。</h2>
+          <p>把主要功能、用途和对应的介绍页面整理成表格，方便快速查找。</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">心语功能一览表</caption>
+          <thead>
+            <tr>
+              <th>功能模块</th>
+              <th>能做什么</th>
+              <th>对应页面</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>情绪日记</td>
+              <td>记录情绪、天气与场景标签；草稿自动保存，断网可写，联网自动同步</td>
+              <td><a href="#diary">情绪日记</a></td>
+            </tr>
+            <tr>
+              <td>AI 共情回复</td>
+              <td>流式陪伴文字、情绪评分、多轮追问「继续聊聊」、语音播报「听它说」</td>
+              <td><a href="#ai">AI 共情回复</a></td>
+            </tr>
+            <tr>
+              <td>趋势与回顾</td>
+              <td>日、周、月情绪趋势，情绪日历热力图，AI 情绪周报（仅用聚合统计）</td>
+              <td><a href="#trend">趋势与回顾</a></td>
+            </tr>
+            <tr>
+              <td>时光轴与写给未来</td>
+              <td>大事前后情绪对比；定时解锁、写给未来自己的信</td>
+              <td><a href="#more">更多功能</a></td>
+            </tr>
+            <tr>
+              <td>匿名树洞</td>
+              <td>匿名发帖（最多 9 张图）、点赞评论、贴主置顶留言、举报与审核</td>
+              <td><a href="treehole.html">匿名树洞</a></td>
+            </tr>
+            <tr>
+              <td>心理自评</td>
+              <td>PHQ-9、GAD-7、PHQ-4 三份量表筛查参考，不做诊断</td>
+              <td><a href="self-check.html">情绪自评</a></td>
+            </tr>
+            <tr>
+              <td>情绪急救包</td>
+              <td>呼吸练习、54321 着陆练习、心理援助热线</td>
+              <td><a href="self-check.html#emergency">情绪急救包</a></td>
+            </tr>
+            <tr>
+              <td>好友与私聊</td>
+              <td>树洞中申请加好友，一对一私聊；私聊不进入 AI</td>
+              <td><a href="treehole.html#friends">树洞 · 好友与私聊</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">说明：心理自评结果仅供自我了解与筛查参考，不构成医学诊断或用药建议。</p>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>想被听见的时候，去树洞坐坐。</h2>
+          <p>或者先做一次心理自评，看看最近的自己过得怎么样。</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-light" href="treehole.html">走进匿名树洞</a>
+          <a class="btn btn-outline-light" href="self-check.html">去做情绪自评</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div>
+        <a class="logo" href="index.html">心语<small>Xinyu</small></a>
+        <p class="footer-desc">AI 情绪日记与匿名树洞。记录情绪，被理解，也看见变化。</p>
+      </div>
+      <div>
+        <h5>站内导航</h5>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="features.html">功能体验</a></li>
+          <li><a href="treehole.html">匿名树洞</a></li>
+          <li><a href="self-check.html">情绪自评</a></li>
+          <li><a href="about.html">关于我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>帮助与支持</h5>
+        <ul>
+          <li><a href="about.html#faq">常见问题</a></li>
+          <li><a href="about.html#privacy">隐私说明</a></li>
+          <li><a href="self-check.html#emergency">情绪急救包</a></li>
+          <li><a href="about.html#contact">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 心语 Xinyu · 保留所有权利</span>
+      <span>记录情绪 · 被理解 · 看见趋势</span>
+    </div>
+    <p class="disclaimer">本项目不提供心理诊断或医疗建议。如遇紧急情况，请拨打 120 或 110。</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

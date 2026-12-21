@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="584" height="1264" role="img" aria-labelledby="t d">
+  <title id="t">心语 v3.4.0.3072 日记详情页与更新说明弹窗示意</title>
+  <desc id="d">日记详情页上叠着 v3.4.0.3072 的更新说明弹窗：版本号与日期、五条更新记录（AI 心理自评上线、三份量表、政策更新、问题修复与开发者随笔），以及「我知道了」按钮和「查看历史更新（共 24 条）」入口。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1f8fa"/>
+      <stop offset=".52" stop-color="#dcecf1"/>
+      <stop offset="1" stop-color="#e9f4f6"/>
+    </linearGradient>
+    <radialGradient id="ga" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gb" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#60a5fa" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gc" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gd" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity=".44"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".58"/>
+      <stop offset=".46" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glassp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".7"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="nav" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".58"/>
+      <stop offset=".72" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="165%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0f172a" flood-opacity=".16"/>
+    </filter>
+    <filter id="ps" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#0b1220" flood-opacity=".34"/>
+    </filter>
+  </defs>
+
+  <!-- 极光背景 -->
+  <rect width="390" height="844" fill="url(#bg)"/>
+  <g filter="url(#soft)">
+    <ellipse cx="60" cy="130" rx="200" ry="170" fill="url(#ga)"/>
+    <ellipse cx="250" cy="34" rx="150" ry="120" fill="url(#ga)" opacity=".5"/>
+    <ellipse cx="352" cy="366" rx="190" ry="210" fill="url(#gb)"/>
+    <ellipse cx="38" cy="662" rx="210" ry="200" fill="url(#gc)"/>
+    <ellipse cx="330" cy="806" rx="180" ry="170" fill="url(#gd)"/>
+  </g>
+
+  <!-- 状态栏 -->
+  <text x="24" y="28" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#1f2933">20:41</text>
+  <g fill="#1f2933">
+    <rect x="302" y="24" width="3" height="4" rx=".8"/>
+    <rect x="307" y="22.5" width="3" height="5.5" rx=".8"/>
+    <rect x="312" y="21" width="3" height="7" rx=".8"/>
+    <rect x="317" y="19.5" width="3" height="8.5" rx=".8"/>
+  </g>
+  <g fill="none" stroke="#1f2933" stroke-linecap="round">
+    <path d="M325.4 23.4a10 10 0 0 1 12.2 0" stroke-width="1.6"/>
+    <path d="M328.4 26.6a5.7 5.7 0 0 1 6.2 0" stroke-width="1.6"/>
+  </g>
+  <circle cx="331.5" cy="29.6" r="1.2" fill="#1f2933"/>
+  <rect x="343" y="19.5" width="21" height="10" rx="3" fill="none" stroke="#1f2933" stroke-width="1.2" opacity=".45"/>
+  <rect x="345" y="21.5" width="15" height="6" rx="1.6" fill="#1f2933"/>
+  <path d="M365.6 22.9v3.2a2 2 0 0 0 0-3.2z" fill="#1f2933" opacity=".45"/>
+
+  <!-- 顶栏 -->
+  <rect x="0" y="44" width="390" height="46" fill="#ffffff" fill-opacity=".62"/>
+  <rect x="0" y="44" width="390" height="46" fill="url(#nav)"/>
+  <path d="M21.6 61.4 15.4 67l6.2 5.6" fill="none" stroke="#1f2933" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="195" y="72.8" text-anchor="middle" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#1f2933">日记详情</text>
+
+  <g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Helvetica Neue',Helvetica,Arial,sans-serif">
+    <!-- 日记卡片 -->
+    <g filter="url(#sh)">
+      <rect x="16" y="102" width="358" height="145" rx="16" fill="#ffffff" fill-opacity=".62" stroke="#ffffff" stroke-opacity=".85"/>
+    </g>
+    <rect x="16" y="102" width="358" height="145" rx="16" fill="url(#glass)"/>
+
+    <rect x="32" y="120" width="40" height="16" rx="3" fill="#0d6f66"/>
+    <text x="52" y="132" text-anchor="middle" font-size="12" fill="#ffffff">开心</text>
+    <text x="80" y="133.2" font-size="15" font-weight="600" fill="#0d6f66">8 分</text>
+    <text x="358" y="132.6" text-anchor="end" font-size="12" fill="#555e68">2026-11-11 18:20</text>
+
+    <text x="32" y="166" font-size="15" fill="#1f2933">把房间彻底收拾了一遍，扔掉三袋没用的</text>
+    <text x="32" y="191.5" font-size="15" fill="#1f2933">东西，心情也跟着轻了一点。</text>
+
+    <text x="32" y="226" font-size="12" fill="#555e68">晴天</text>
+    <text x="64" y="226" font-size="12" fill="#555e68">私密</text>
+
+    <!-- AI 的陪伴 -->
+    <text x="20" y="300" font-size="16" font-weight="600" fill="#1f2933">AI 的陪伴</text>
+    <g filter="url(#sh)">
+      <rect x="16" y="314" width="358" height="136" rx="16" fill="#ffffff" fill-opacity=".62" stroke="#ffffff" stroke-opacity=".85"/>
+    </g>
+    <rect x="16" y="314" width="358" height="136" rx="16" fill="url(#glass)"/>
+    <text x="32" y="350" font-size="15" fill="#1f2933">整理外部空间常常会顺带整理到里面。</text>
+    <text x="32" y="379" font-size="15" fill="#1f2933">今天这份轻可以记下来，下次心里堵的时候</text>
+    <text x="32" y="408" font-size="15" fill="#1f2933">也去收一个抽屉。</text>
+
+    <!-- 操作按钮 -->
+    <rect x="16" y="482" width="358" height="46" rx="23" fill="#0d6f66"/>
+    <text x="195" y="510.3" text-anchor="middle" font-size="15" font-weight="500" fill="#ffffff">重新生成 AI 回复</text>
+
+    <rect x="16.5" y="542.5" width="357" height="45" rx="22.5" fill="#ffffff" fill-opacity=".72" stroke="#e50a22"/>
+    <text x="195" y="570.3" text-anchor="middle" font-size="15" font-weight="500" fill="#e50a22">删除这篇日记</text>
+  </g>
+
+  <!-- 弹窗遮罩 -->
+  <rect x="0" y="44" width="390" height="800" fill="#0b1220" opacity=".42"/>
+
+  <!-- 更新说明弹窗 · v3.4.0.3072 -->
+  <g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Helvetica Neue',Helvetica,Arial,sans-serif">
+    <g filter="url(#ps)">
+      <rect x="31" y="173" width="328" height="498" rx="16" fill="#ffffff"/>
+    </g>
+    <rect x="31" y="173" width="328" height="498" rx="16" fill="url(#glassp)" stroke="#ffffff" stroke-opacity=".9"/>
+
+    <text x="195" y="212" text-anchor="middle" font-size="18" font-weight="600" fill="#1f2933">更新说明</text>
+    <text x="195" y="231" text-anchor="middle" font-size="12" fill="#555e68">v3.4.0.3072 · 2026-11-11</text>
+
+    <rect x="49" y="255" width="292" height="312" rx="10" fill="#f2f5f8"/>
+
+    <!-- 条目一：AI 心理自评上线 -->
+    <circle cx="66" cy="281" r="1.8" fill="#0b63c5"/>
+    <text x="73" y="286" font-size="14" fill="#1f2933">AI 心理自评功能上线了：</text>
+    <text x="73" y="310" font-size="14" fill="#1f2933">在「我的 - 心理自评」里可以做一份</text>
+    <text x="73" y="334" font-size="14" fill="#1f2933">心理健康自评问卷，系统会给出分数</text>
+    <text x="73" y="358" font-size="14" fill="#1f2933">和分析报告</text>
+
+    <!-- 条目二：三份量表 -->
+    <circle cx="66" cy="377" r="1.8" fill="#0b63c5"/>
+    <text x="73" y="382" font-size="14" fill="#1f2933">三份量表：抑郁自评量表（PHQ-9）、</text>
+    <text x="73" y="406" font-size="14" fill="#1f2933">焦虑自评量表（GAD-7）、</text>
+    <text x="73" y="430" font-size="14" fill="#1f2933">抑郁焦虑量表（PHQ-4）</text>
+
+    <!-- 条目三：政策更新 -->
+    <circle cx="66" cy="449" r="1.8" fill="#0b63c5"/>
+    <text x="73" y="454" font-size="14" fill="#1f2933">更新了我们的政策，请确保充分阅读</text>
+    <text x="73" y="478" font-size="14" fill="#1f2933">并理解后再同意</text>
+
+    <!-- 条目四：问题修复 -->
+    <circle cx="66" cy="497" r="1.8" fill="#0b63c5"/>
+    <text x="73" y="502" font-size="14" fill="#1f2933">修复了一些过往的bug以及本次更新</text>
+    <text x="73" y="526" font-size="14" fill="#1f2933">造成的一些错误</text>
+
+    <!-- 条目五：开发者随笔 -->
+    <circle cx="66" cy="545" r="1.8" fill="#0b63c5"/>
+    <text x="73" y="550" font-size="14" fill="#555e68">（好困，好想睡觉.zzz....）</text>
+
+    <!-- 按钮与历史入口 -->
+    <rect x="49" y="583" width="292" height="44" rx="22" fill="#0d6f66"/>
+    <text x="195" y="610.8" text-anchor="middle" font-size="15" font-weight="500" fill="#ffffff">我知道了</text>
+    <text x="195" y="650" text-anchor="middle" font-size="13" fill="#0d6f66">查看历史更新（共 24 条）›</text>
+  </g>
+
+  <!-- 底部指示条 -->
+  <rect x="135" y="818" width="120" height="5" rx="2.5" fill="#1f2933" opacity=".26"/>
+</svg>

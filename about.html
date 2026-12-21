@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="关于心语：项目理念、角色边界、隐私原则、常见问题与联系方式。">
+  <title>关于我们 · 心语</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap topbar">
+    <a class="logo" href="index.html">心语<small>Xinyu</small></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="features.html">功能体验</a>
+      <a href="treehole.html">匿名树洞</a>
+      <a href="self-check.html">情绪自评</a>
+      <a href="about.html" class="active">关于我们</a>
+    </nav>
+    <a class="nav-cta" href="features.html#diary">开始记录</a>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">首页</a> / 关于我们</p>
+      <p class="eyebrow">关于心语</p>
+      <h1>认真接住每一份情绪。</h1>
+      <p>心语是一个 AI 情绪日记与匿名树洞项目：写情绪日记，AI 给你共情回复、情绪评分与趋势分析；也可以匿名发到树洞，获得点赞、评论与陪伴感。</p>
+    </div>
+  </section>
+
+  <section class="block" id="idea">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="num">01 — 项目理念</div>
+        <div>
+          <h2>核心不是做心理诊断，而是三件小事。</h2>
+          <p>记录情绪、被理解、看见趋势。心语希望成为一个温和、可靠、没有压力的情绪角落。</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">📝</div>
+          <h3>记录情绪</h3>
+          <p>用很低的门槛写下今天的心情。情绪、天气、场景标签点选即可，草稿自动保存，断网也能继续写。</p>
+        </article>
+        <article class="card">
+          <div class="ico">💬</div>
+          <h3>被理解</h3>
+          <p>AI 用温和的文字回应你的记录，树洞里的陌生人也能给你一个赞、一句「我懂」。被听见，本身就是一种支持。</p>
+        </article>
+        <article class="card">
+          <div class="ico">📈</div>
+          <h3>看见趋势</h3>
+          <p>把零散的日记整理成趋势、情绪日历与周报，让你在回头看的时候，看见自己正在走过的路。</p>
+        </article>
+      </div>
+      <p class="note mt-30">心语不做心理诊断，也不提供用药建议。心理自评只做到「筛查 + 提示就医」，遇到危机内容时会给出关怀提示并提醒管理员跟进。如果你正经历困扰，请尽快联系专业人员。</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="roles">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="num">02 — 角色与边界</div>
+        <div>
+          <h2>不同角色，各自的边界。</h2>
+          <p>普通用户、管理员、子管理员和客服看到的页面与能做的事情彼此分开，权限在服务端强制校验。</p>
+        </div>
+      </div>
+      <div class="roles">
+        <article class="role">
+          <h3>普通用户</h3>
+          <p class="role-sub">记录与陪伴</p>
+          <ul>
+            <li>写日记，查看趋势与周报</li>
+            <li>参与树洞互动，加好友私聊</li>
+            <li>心理自评，联系客服</li>
+            <li>导出数据，或注销账号</li>
+          </ul>
+        </article>
+        <article class="role">
+          <h3>管理员</h3>
+          <p class="role-sub">主管理员 ADMIN</p>
+          <ul>
+            <li>管理用户、日记、树洞与评论</li>
+            <li>处理举报与危机预警</li>
+            <li>查看日记正文需填写理由并留痕</li>
+            <li>查看全部客服会话与运营看板</li>
+          </ul>
+        </article>
+        <article class="role">
+          <h3>子管理员</h3>
+          <p class="role-sub">SUB_ADMIN</p>
+          <ul>
+            <li>由主管理员在后台创建</li>
+            <li>管理用户、树洞、评论、举报与反馈</li>
+            <li>看不到日记原文与危机预警</li>
+            <li>不能再创建管理员</li>
+          </ul>
+        </article>
+        <article class="role">
+          <h3>客服</h3>
+          <p class="role-sub">STAFF</p>
+          <ul>
+            <li>在客服工作台回复用户咨询</li>
+            <li>只能看到待接手和自己接手的会话</li>
+            <li>不能写日记、发帖或加好友</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="stack">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="num">03 — 技术选型</div>
+        <div>
+          <h2>一个 Java + H5 的完整项目。</h2>
+          <p>本项目最初以开源全栈应用的形式实现，本网站是面向课程作业制作的静态展示版，保留了核心内容与视觉风格。</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">心语技术选型一览</caption>
+          <thead>
+            <tr>
+              <th>层次</th>
+              <th>主要技术</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>后端</td>
+              <td>JDK 17 · Spring Boot 3.x · Spring Security + JWT · MyBatis-Plus · MySQL 8 · Redis · SSE 流式回复</td>
+            </tr>
+            <tr>
+              <td>前端</td>
+              <td>Vue3 + Vite · Vant4 · Pinia · Axios · ECharts · Vue Router</td>
+            </tr>
+            <tr>
+              <td>AI 能力</td>
+              <td>DeepSeek / 通义 / OpenAI 兼容接口，API Key 只保存在后端</td>
+            </tr>
+            <tr>
+              <td>部署</td>
+              <td>Nginx + Docker Compose，数据保存在自己的服务器上</td>
+            </tr>
+            <tr>
+              <td>本展示站</td>
+              <td>原生 HTML5 + CSS3 + 少量 JavaScript（仅用于自评计算），不依赖任何外部框架与链接</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block dark" id="privacy">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="num">04 — 隐私说明</div>
+        <div>
+          <h2>心理健康相关的产品，隐私是底线。</h2>
+          <p>这些原则已经落实在项目的代码与流程中，而不只是写在文档里。</p>
+        </div>
+      </div>
+      <div class="principles">
+        <div class="promise">
+          <h4>AI 只接收统计数据</h4>
+          <p>周报与量表解读只使用聚合后的数字，不会发送日记原文。写日记后的共情回复会结合当前内容生成。</p>
+        </div>
+        <div class="promise">
+          <h4>分数由服务端计算</h4>
+          <p>前端提交的分数不作数，量表结果以服务端重新计算为准。</p>
+        </div>
+        <div class="promise">
+          <h4>危机检测不依赖 AI</h4>
+          <p>命中自伤相关词句时弹出关怀提示，并通知管理员跟进；PHQ-9 第 9 题不为 0 时也会生成预警。</p>
+        </div>
+        <div class="promise">
+          <h4>查看正文需要留痕</h4>
+          <p>管理员查看日记正文必须填写理由，审计写入失败时会拒绝查看。</p>
+        </div>
+        <div class="promise">
+          <h4>登录防爆破</h4>
+          <p>账号级临时锁定加上 IP 级限流，失败计数保存在数据库中。</p>
+        </div>
+        <div class="promise">
+          <h4>密钥与定位</h4>
+          <p>API Key 只从环境变量读取。定位需单独授权，坐标只保存在浏览器本地。</p>
+        </div>
+        <div class="promise">
+          <h4>日记正文只给自己看</h4>
+          <p>唯一的例外是命中危机关键词时。日记内容不会展示给其他普通用户。</p>
+        </div>
+        <div class="promise">
+          <h4>私聊只给两个人看</h4>
+          <p>私聊不进入 AI，也不生成危机工单。删除好友后，历史消息仍可翻看。</p>
+        </div>
+        <div class="promise">
+          <h4>匿名树洞的边界</h4>
+          <p>树洞不显示公开用户名；管理员处理举报或安全问题时，必要时可查看相关记录并留下审计痕迹。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="num">05 — 常见问题</div>
+        <div>
+          <h2>你可能想知道的事情。</h2>
+        </div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>心语是免费的吗？</summary>
+          <p>心语是一个原创项目，本网站是它的静态展示版，所有页面都可以免费浏览。完整版以开源方式提供，如果自行部署，主要成本来自服务器，以及可选的 AI 模型调用费用。</p>
+        </details>
+        <details>
+          <summary>我的日记会被发送给 AI 吗？</summary>
+          <p>写日记后的共情回复会结合当前内容生成，但周报与量表解读只接收聚合统计，不会发送日记原文。私聊内容不进入 AI。</p>
+        </details>
+        <details>
+          <summary>没有网络时还能用吗？</summary>
+          <p>完整版中，断网时仍能写日记，内容会先保存在本地队列中，联网后自动同步。本展示网站只需要浏览器即可打开，无需联网。</p>
+        </details>
+        <details>
+          <summary>心语能替代心理咨询或诊断吗？</summary>
+          <p>不能。心语不做心理诊断，也不提供用药建议。量表结果仅供参考。如果你正经历困扰，请尽快联系专业人员，或拨打心理援助热线 12356。</p>
+        </details>
+        <details>
+          <summary>匿名树洞真的匿名吗？</summary>
+          <p>树洞不显示公开的用户名。管理员为了处理举报或安全问题，在必要时仍可能查看相关记录，并会留下审计痕迹。匿名不等于没有责任，请友善表达。</p>
+        </details>
+        <details>
+          <summary>为什么网站上有些数据写着「示例」？</summary>
+          <p>因为这是静态展示页面，没有连接真实服务器。界面示意、趋势图、情绪日历与树洞帖子均来自演示数据或原创示例，用于说明界面与功能效果。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="num">06 — 联系我们</div>
+        <div>
+          <h2>有想法，或者需要帮助，都可以找到我们。</h2>
+          <p>无论是使用反馈、内容建议，还是想了解项目本身，欢迎通过下面的方式联系。</p>
+        </div>
+      </div>
+      <div class="contact-box">
+        <div>
+          <h2>联系渠道</h2>
+          <p class="mt-16">我们会认真阅读每一条反馈，也请保护好自己的隐私，不要在公开渠道透露敏感信息。</p>
+        </div>
+        <ul class="contact-list">
+          <li><span class="k">项目邮箱</span><span class="v"><a href="mailto:zivenzhang44@gmail.com">zivenzhang44@gmail.com</a></span></li>
+          <li><span class="k">开源仓库</span><span class="v">GitHub · CCnotcc016/xinyu</span></li>
+          <li><span class="k">项目名称</span><span class="v">心语 Xinyu · AI 情绪日记与匿名树洞</span></li>
+          <li><span class="k">反馈建议</span><span class="v">可通过邮箱说明你的问题或建议，并注明「心语反馈」</span></li>
+        </ul>
+      </div>
+
+      <div class="hotline mt-30" id="hotline">
+        <div>
+          <div class="hotline-num">12356</div>
+          <p>全国统一心理援助热线</p>
+        </div>
+        <div>
+          <p><strong>如果你或身边的人正处于危机中：</strong>请优先联系专业人员，拨打 <strong>12356</strong>；紧急情况请拨打 <strong>120</strong> 或 <strong>110</strong>，并尽量让身边有人陪伴。</p>
+          <p>心语不能替代心理咨询、诊断或治疗，但希望能在你需要的时候，陪你走一小段路。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div>
+        <a class="logo" href="index.html">心语<small>Xinyu</small></a>
+        <p class="footer-desc">AI 情绪日记与匿名树洞。记录情绪，被理解，也看见变化。</p>
+      </div>
+      <div>
+        <h5>站内导航</h5>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="features.html">功能体验</a></li>
+          <li><a href="treehole.html">匿名树洞</a></li>
+          <li><a href="self-check.html">情绪自评</a></li>
+          <li><a href="about.html">关于我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>帮助与支持</h5>
+        <ul>
+          <li><a href="about.html#faq">常见问题</a></li>
+          <li><a href="about.html#privacy">隐私说明</a></li>
+          <li><a href="self-check.html#emergency">情绪急救包</a></li>
+          <li><a href="about.html#contact">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 心语 Xinyu · 保留所有权利</span>
+      <span>记录情绪 · 被理解 · 看见趋势</span>
+    </div>
+    <p class="disclaimer">本项目不提供心理诊断或医疗建议。如遇紧急情况，请拨打 120 或 110。</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

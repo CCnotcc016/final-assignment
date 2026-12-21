@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="心语情绪自评：PHQ-4 互动自评、三份量表介绍与情绪急救包。">
+  <title>情绪自评 · 心语</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap topbar">
+    <a class="logo" href="index.html">心语<small>Xinyu</small></a>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="features.html">功能体验</a>
+      <a href="treehole.html">匿名树洞</a>
+      <a href="self-check.html" class="active">情绪自评</a>
+      <a href="about.html">关于我们</a>
+    </nav>
+    <a class="nav-cta" href="features.html#diary">开始记录</a>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">首页</a> / 情绪自评</p>
+      <p class="eyebrow">情绪自评 · 情绪急救</p>
+      <h1>花两分钟，和当下的自己打个招呼。</h1>
+      <p>下面的 PHQ-4 自评包含 4 道题，帮你快速了解最近两周的情绪与担忧程度。它只是一次温和的自我观察，不是诊断。</p>
+    </div>
+  </section>
+
+  <section class="block" id="phq4">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="num">01 — 互动自评</div>
+        <div>
+          <h2>PHQ-4 情绪自评</h2>
+          <p>请回想<strong>最近两周</strong>，以下问题困扰你的频率有多高？根据自己的真实感受选择即可，不必反复斟酌。</p>
+        </div>
+      </div>
+
+      <form id="phq4-form">
+        <div class="table-wrap">
+          <table class="scale-table">
+            <caption class="sr-only">PHQ-4 情绪自评量表</caption>
+            <thead>
+              <tr>
+                <th scope="col">在过去两周里，你有多少时间……</th>
+                <th scope="col">完全不会<br>0 分</th>
+                <th scope="col">好几天<br>1 分</th>
+                <th scope="col">一半以上天数<br>2 分</th>
+                <th scope="col">几乎每天<br>3 分</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="qnum">1</span>做事时提不起劲或没有兴趣</td>
+                <td class="opt"><label><input type="radio" name="q1" value="0" aria-label="第 1 题：完全不会"></label></td>
+                <td class="opt"><label><input type="radio" name="q1" value="1" aria-label="第 1 题：好几天"></label></td>
+                <td class="opt"><label><input type="radio" name="q1" value="2" aria-label="第 1 题：一半以上天数"></label></td>
+                <td class="opt"><label><input type="radio" name="q1" value="3" aria-label="第 1 题：几乎每天"></label></td>
+              </tr>
+              <tr>
+                <td><span class="qnum">2</span>感到心情低落、沮丧或绝望</td>
+                <td class="opt"><label><input type="radio" name="q2" value="0" aria-label="第 2 题：完全不会"></label></td>
+                <td class="opt"><label><input type="radio" name="q2" value="1" aria-label="第 2 题：好几天"></label></td>
+                <td class="opt"><label><input type="radio" name="q2" value="2" aria-label="第 2 题：一半以上天数"></label></td>
+                <td class="opt"><label><input type="radio" name="q2" value="3" aria-label="第 2 题：几乎每天"></label></td>
+              </tr>
+              <tr>
+                <td><span class="qnum">3</span>感觉紧张、焦虑或急切</td>
+                <td class="opt"><label><input type="radio" name="q3" value="0" aria-label="第 3 题：完全不会"></label></td>
+                <td class="opt"><label><input type="radio" name="q3" value="1" aria-label="第 3 题：好几天"></label></td>
+                <td class="opt"><label><input type="radio" name="q3" value="2" aria-label="第 3 题：一半以上天数"></label></td>
+                <td class="opt"><label><input type="radio" name="q3" value="3" aria-label="第 3 题：几乎每天"></label></td>
+              </tr>
+              <tr>
+                <td><span class="qnum">4</span>不能够停止或控制担忧</td>
+                <td class="opt"><label><input type="radio" name="q4" value="0" aria-label="第 4 题：完全不会"></label></td>
+                <td class="opt"><label><input type="radio" name="q4" value="1" aria-label="第 4 题：好几天"></label></td>
+                <td class="opt"><label><input type="radio" name="q4" value="2" aria-label="第 4 题：一半以上天数"></label></td>
+                <td class="opt"><label><input type="radio" name="q4" value="3" aria-label="第 4 题：几乎每天"></label></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="scale-toolbar">
+          <button type="submit" class="btn btn-solid">查看自评结果</button>
+          <button type="reset" class="btn btn-ghost">重新选择</button>
+          <span class="table-note">全部题目完成后即可查看结果</span>
+        </div>
+        <div class="result" id="phq4-result" role="status" aria-live="polite"></div>
+      </form>
+
+      <p class="note mt-24">重要提示：自评结果仅供自我了解与筛查参考，不构成任何医学诊断或用药建议。如果你正被情绪困扰，或出现伤害自己的想法，请不要独自承受，及时联系专业人员或拨打心理援助热线 <strong>12356</strong>。</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="scales">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="num">02 — 三份量表</div>
+        <div>
+          <h2>心语里的心理自评，是什么？</h2>
+          <p>完整版心语提供 PHQ-9、GAD-7 与 PHQ-4 三份量表。分数由服务端计算，前端提交的分数不作数，结果只用于筛查与提示。</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">心语心理自评量表介绍</caption>
+          <thead>
+            <tr>
+              <th>量表</th>
+              <th>题目数</th>
+              <th>主要用途</th>
+              <th>说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>PHQ-9</strong></td>
+              <td>9 题</td>
+              <td>抑郁相关症状的筛查</td>
+              <td>第 9 题涉及自伤想法，若得分不为 0 会直接生成一条预警并提示联系专业人员</td>
+            </tr>
+            <tr>
+              <td><strong>GAD-7</strong></td>
+              <td>7 题</td>
+              <td>焦虑相关症状的筛查</td>
+              <td>了解近两周焦虑、紧张与担忧的出现频率</td>
+            </tr>
+            <tr>
+              <td><strong>PHQ-4</strong></td>
+              <td>4 题</td>
+              <td>情绪与焦虑的快速初筛</td>
+              <td>由 PHQ-2 与 GAD-2 组成，适合用两分钟快速了解近期状态，即上方互动表</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">以上量表均为常用筛查工具。心语只做到「筛查 + 提示就医」，不做心理诊断，也不给用药建议。</p>
+    </div>
+  </section>
+
+  <section class="block" id="emergency">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="num">03 — 情绪急救包</div>
+        <div>
+          <h2>情绪突然翻涌时，先给当下一个支点。</h2>
+          <p>下面的练习不需要任何工具，也不要求你立刻平静。挑一个愿意尝试的，跟着做一小会儿就好。</p>
+        </div>
+      </div>
+
+      <div class="breath-panel">
+        <div class="breath-circle" aria-hidden="true">吸气 4 秒<br>呼气 6 秒</div>
+        <div>
+          <h3>呼吸练习：慢慢吸，长长呼</h3>
+          <p>当心跳加快、脑子发懵时，先把注意力放回呼吸。跟着左侧的圆圈节奏，感受气息进出身体。</p>
+          <ol>
+            <li>找一个舒服的姿势，肩膀自然放松</li>
+            <li>用鼻子慢慢吸气 4 秒，让空气充满腹部</li>
+            <li>用嘴巴缓缓呼气 6 秒，像吹蜡烛一样轻柔</li>
+            <li>重复 5 到 8 轮，直到身体稍微松下来</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="mt-30">
+        <h3 class="sub-title">54321 着陆练习</h3>
+        <p class="sub-desc">当情绪让人发飘、思绪停不下来时，按顺序说出身边的细节，把自己轻轻带回此刻。</p>
+        <div class="grounding">
+          <div><strong>5</strong><span>看见的东西</span></div>
+          <div><strong>4</strong><span>触摸到的东西</span></div>
+          <div><strong>3</strong><span>听到的声音</span></div>
+          <div><strong>2</strong><span>闻到的气味</span></div>
+          <div><strong>1</strong><span>尝到的味道</span></div>
+        </div>
+      </div>
+
+      <div class="hotline mt-30" id="hotline">
+        <div>
+          <div class="hotline-num">12356</div>
+          <p>全国统一心理援助热线</p>
+        </div>
+        <div>
+          <p><strong>如果遇到紧急情况：</strong>请拨打 <strong>120</strong>（医疗急救）或 <strong>110</strong>（报警求助），并尽量让自己身边有人陪伴。</p>
+          <p>也可以联系学校心理中心、医院心理科或你信任的老师、家人与朋友。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="when">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="num">04 — 什么时候求助</div>
+        <div>
+          <h2>这些信号，值得认真对待。</h2>
+          <p>心语不是医院，也不能替代心理咨询。出现以下情况时，请把求助当作一件正常且重要的事。</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico warm">📆</div>
+          <h3>持续时间较长</h3>
+          <p>情绪低落、紧张或担忧持续两周以上，且自己很难调整过来。</p>
+        </article>
+        <article class="card">
+          <div class="ico warm">🌙</div>
+          <h3>影响日常生活</h3>
+          <p>睡眠、食欲、注意力或学习工作明显受到影响，和身边的人越来越疏远。</p>
+        </article>
+        <article class="card">
+          <div class="ico warm">🆘</div>
+          <h3>出现危险想法</h3>
+          <p>出现伤害自己或他人的想法、计划或行为时，请立即告诉身边信任的人，并寻求专业帮助。</p>
+        </article>
+      </div>
+      <div class="actions mt-30">
+        <a class="btn btn-solid" href="about.html#contact">查看求助与联系渠道</a>
+        <a class="btn btn-ghost" href="treehole.html">去树洞说说心事</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div>
+        <a class="logo" href="index.html">心语<small>Xinyu</small></a>
+        <p class="footer-desc">AI 情绪日记与匿名树洞。记录情绪，被理解，也看见变化。</p>
+      </div>
+      <div>
+        <h5>站内导航</h5>
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="features.html">功能体验</a></li>
+          <li><a href="treehole.html">匿名树洞</a></li>
+          <li><a href="self-check.html">情绪自评</a></li>
+          <li><a href="about.html">关于我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>帮助与支持</h5>
+        <ul>
+          <li><a href="about.html#faq">常见问题</a></li>
+          <li><a href="about.html#privacy">隐私说明</a></li>
+          <li><a href="self-check.html#emergency">情绪急救包</a></li>
+          <li><a href="about.html#contact">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 心语 Xinyu · 保留所有权利</span>
+      <span>记录情绪 · 被理解 · 看见趋势</span>
+    </div>
+    <p class="disclaimer">本项目不提供心理诊断或医疗建议。如遇紧急情况，请拨打 120 或 110。</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
